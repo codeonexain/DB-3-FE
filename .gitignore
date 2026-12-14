@@ -1,6 +1,5 @@
 node_modules/
 .next/
-config.bat
 .DS_Store
 dist/
 build/
@@ -11,3 +10,5 @@ coverage/
 .vscode/
 *.sublime-project
 *.sublime-workspace
+
+.env
